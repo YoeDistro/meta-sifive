@@ -1,6 +1,8 @@
 require recipes-bsp/u-boot/u-boot-common.inc
 require recipes-bsp/u-boot/u-boot.inc
 
+FILESEXTRAPATHS:prepend := "${LAYERDIR_oe-core}/recipes-bsp/u-boot/files:"
+
 PROVIDES += "u-boot"
 
 DEPENDS += "bc-native dtc-native gnutls-native python3-pyelftools-native"
